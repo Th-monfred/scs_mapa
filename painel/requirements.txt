@@ -1,0 +1,4 @@
+# Só o que o painel precisa para rodar (o notebook usa o requirements.txt da raiz)
+streamlit>=1.50
+plotly>=6.0
+pandas>=2.2

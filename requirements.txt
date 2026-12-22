@@ -1,0 +1,7 @@
+# Ambiente do painel de São Caetano do Sul
+pandas>=2.2
+geopandas>=1.0
+pyogrio>=0.10
+matplotlib>=3.9
+pypdf>=5.0
+ipykernel>=6.29

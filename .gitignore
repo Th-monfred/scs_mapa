@@ -1,0 +1,15 @@
+# Ambiente Python e arquivos temporários
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+
+# Originais do IBGE: grandes (Brasil ou estado inteiro) e podem ser baixados de novo.
+# O painel usa só a pasta "dados", gerada por preparar_dados.py.
+/Agregados_por_*.csv
+/SP_bairros/
+/*.xlsx
+/*.ods
+
+# Plano de ação: documento de trabalho, fora do repositório público
+/*.pdf

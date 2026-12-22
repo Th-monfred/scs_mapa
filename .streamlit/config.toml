@@ -1,0 +1,10 @@
+[theme]
+base = "light"
+primaryColor = "#257de0"
+
+[server]
+showEmailPrompt = false
+enableStaticServing = true
+
+[browser]
+gatherUsageStats = false
